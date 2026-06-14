@@ -1,0 +1,10 @@
+{
+  "name": "joms-ai",
+  "version": "1.0.0",
+  "description": "JOMS AI WhatsApp Bot",
+  "main": "index.js",
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "fs-extra": "^11.2.0"
+  }
+}

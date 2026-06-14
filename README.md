@@ -1,0 +1,2 @@
+# JOMS-AI
+JUST A NORMAL GUY 😂
